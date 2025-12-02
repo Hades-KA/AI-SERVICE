@@ -1,0 +1,67 @@
+# Virtual environments
+venv-ai/
+GiaoDien/venv/
+.venv/
+venv/
+env/
+*/venv/
+*/.venv/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.so
+*.dylib
+
+# Build/packaging
+build/
+dist/
+wheels/
+*.egg-info/
+.eggs/
+*.egg
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Tests/coverage
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+nosetests.xml
+coverage.xml
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Env files
+.env
+.env.*
+!.env.example
+
+# Logs (optional)
+logs/
+*.log
+
+# IDE/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Large model artifacts (optional - bật nếu cần)
+# models/*.pkl
+# models/*.pt
+# models/*.bin
+# checkpoints/

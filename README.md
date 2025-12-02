@@ -1,0 +1,1 @@
+venv-ai\Scripts\activate
