@@ -184,7 +184,7 @@ Chỉ cần nhớ: **mỗi lần chạy AI**:
 
 
 cd D:\AI-SERVICE
-.\venv-ai\Scripts\Activate.ps1
+venv-ai\Scripts\Activate
 python main.py
 ```
 
